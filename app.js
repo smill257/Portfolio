@@ -8,7 +8,7 @@ const toolNotes=Object.freeze({
  snyk:{name:'Snyk',use:'API access to vulnerability and dependency data.',where:'AppSec reporting and analysis, including support for the Snyk-to-GitLab migration.'},
  postgresql:{name:'PostgreSQL',use:'Organizing exception records, finding history, and security-report data.',where:'Python workflows for exception reconciliation, scheduled follow-up, and security reporting.'},
  elastic:{name:'Elastic Stack',use:'Familiarity with Elastic Stack (ELK).',where:'Part of the broader set of security tools I know.'},
- googlecloud:{name:'Google Cloud',use:'Cloud storage for security reports and SBOM snapshots; SQL in BigQuery.',where:'Scheduled data collection, report-query tooling, and organized dependency evidence.'},
+ googlecloud:{name:'Google Cloud',use:'Cloud Run functions, Cloud SQL, and Cloud Storage for AppSec automation.',where:'Scheduled security data pipelines, report-query tooling, and dependency snapshots.'},
  putty:{name:'PuTTY',use:'Familiarity with a remote-access tool.',where:'Part of my broader systems and security toolkit.'},
  postman:{name:'Postman',use:'Familiarity with an API tool.',where:'Part of my API toolkit alongside GraphQL and REST.'}
 });

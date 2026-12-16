@@ -5,12 +5,12 @@
   "mainEntity": {
     "@type": "Person",
     "name": "Sam Miller",
-    "jobTitle": "Application Security Analyst",
+    "jobTitle": "Application Security Consultant",
     "homeLocation": {
       "@type": "Place",
       "name": "Atlanta, Georgia"
     },
-    "description": "Application Security Analyst based in Atlanta. I write Python, work with GraphQL and REST APIs, organize security data, build security data pipelines, automate exception follow-up and SBOM collection, interpret security findings, and partner with developers on remediation. I earned a B.B.A. in Information Security & Assurance from Kennesaw State University, graduating Magna Cum Laude, and took part in the USG Goes Global (USGG) study abroad experience in London in June and July 2024.",
+    "description": "Application Security Consultant based in Atlanta. I investigate application security findings, support developers with remediation, and integrate security testing into GitLab CI/CD. My work includes dependency analysis, exception tracking, a security data lake, and Python cloud functions for security reporting. B.B.A. in Information Security & Assurance, Kennesaw State University, Magna Cum Laude.",
     "sameAs": [
       "https://github.com/smill257",
       "https://www.linkedin.com/in/booleanmethods/"
@@ -46,7 +46,16 @@
       "Google Cloud Storage",
       "CycloneDX SBOMs",
       "FastMCP",
-      "Security data pipelines"
+      "Security data pipelines",
+      "Software supply chain security",
+      "deps.dev",
+      "OSV",
+      "SPDX",
+      "Cloud Run",
+      "Cloud SQL",
+      "CISA KEV",
+      "EPSS",
+      "Bruno"
     ],
     "subjectOf": [
       {
@@ -74,39 +83,39 @@
       },
       {
         "@type": "CreativeWork",
-        "name": "Build useful security data pipelines",
+        "name": "Investigate findings and scanner behavior",
         "genre": "Professional work summary",
-        "description": "I collect repository and finding data through APIs, organize it into consistent records, and build repeatable reporting workflows. Gives engineering and leadership a clearer view of the data they need to review."
+        "description": "I investigate false positives, scanner transitions, and security-policy conflicts, and support developers when merge requests are blocked. Helps teams distinguish remediation work from scanner or policy issues."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Build a security data lake",
+        "genre": "Professional work summary",
+        "description": "I developed the architecture for an AppSec data lake and Python cloud functions to collect security reports and metrics. Gives engineers and leadership a consistent view of security work and remediation priorities."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Understand software supply chain risk",
+        "genre": "Professional work summary",
+        "description": "I built CycloneDX SBOM collection and dependency-health workflows to review package age, deprecation, advisories, and license information. Adds lifecycle context to dependency inventories and remediation decisions."
       },
       {
         "@type": "CreativeWork",
         "name": "Keep exceptions connected to findings",
         "genre": "Professional work summary",
-        "description": "I built scheduled workflows to track approved exceptions, match them to findings, and revisit them when the approval expires. Keeps exception follow-up connected to the current state of a finding."
+        "description": "I review security exception requests and their mitigation and remediation plans, and built workflows to track approved exceptions and expired approvals. Keeps exception follow-up connected to the finding as scanner results change."
       },
       {
         "@type": "CreativeWork",
         "name": "Make security reports easier to query",
         "genre": "Professional work summary",
-        "description": "I built Python tools for looking up security-report data, checking incoming files, and reviewing upcoming exception dates. Makes recurring questions easier to answer without repeatedly downloading whole reports."
-      },
-      {
-        "@type": "CreativeWork",
-        "name": "Investigate findings and scanner behavior",
-        "genre": "Professional work summary",
-        "description": "I configure scanners, investigate false positives and unexpected finding-state changes, and work with developers on remediation. Helps distinguish a code issue from a scan or policy issue before deciding what to do next."
-      },
-      {
-        "@type": "CreativeWork",
-        "name": "Organize dependency evidence",
-        "genre": "Professional work summary",
-        "description": "I built scheduled API workflows to collect CycloneDX software bills of materials and organize dependency snapshots for review. Keeps dependency information available beyond an individual pipeline run."
+        "description": "I built Python and MCP tools to query security reports, look up repository context, review exception status, and investigate CVE exposure. Makes recurring AppSec questions easier to answer and helps focus investigation."
       },
       {
         "@type": "CreativeWork",
         "name": "Make security tools easier to adopt",
         "genre": "Professional work summary",
-        "description": "I supported the move from Snyk to GitLab with integration checks, reporting, automation, and walkthroughs for embedded engineers. Helps engineers understand the new tools and what changed in their workflow."
+        "description": "I supported the Snyk-to-GitLab migration through integration validation, reporting, automation, and walkthroughs for embedded engineers. Helps engineers understand scanner changes and act on relevant findings."
       }
     ]
   }
