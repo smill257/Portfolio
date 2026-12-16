@@ -10,7 +10,7 @@ const toolNotes=Object.freeze({
  elastic:{name:'Elastic Stack',use:'Familiarity with Elastic Stack (ELK).',where:'Part of the broader set of security tools I know.'},
  googlecloud:{name:'Google Cloud',use:'Cloud Run functions, Cloud SQL, and Cloud Storage for AppSec automation.',where:'Scheduled security data pipelines, report-query tooling, and dependency snapshots.'},
  putty:{name:'PuTTY',use:'Familiarity with a remote-access tool.',where:'Part of my broader systems and security toolkit.'},
- postman:{name:'Postman',use:'Familiarity with an API tool.',where:'Part of my API toolkit alongside GraphQL and REST.'}
+ bruno:{name:'Bruno',use:'Building and documenting REST and GraphQL API collections.',where:'Repeatable security investigations and API guides for teammates.'}
 });
 const buttons=[...document.querySelectorAll('[data-tool]')];
 const toolName=document.getElementById('tool-name');
