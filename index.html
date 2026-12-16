@@ -12,6 +12,7 @@
 <title>Sam Miller | Application Security</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="work-showcase.css">
 <script src="app.js" defer></script>
 </head>
 <body itemscope itemtype="https://schema.org/ProfilePage">
@@ -45,35 +46,15 @@
 
 <section id="work" class="section work-section wrap" aria-labelledby="work-title">
   <header class="section-heading"><p class="eyebrow">01 / THE DAY JOB</p><h2 id="work-title">AppSec in practice</h2><p>Security engineering, investigation, and developer support. Selected work from my contract role.</p></header>
-  <div class="employment">
-    <div class="employer-lockup"><p class="employer-name">Macy&rsquo;s Technology</p><p class="employer-role">Application Security Consultant</p></div>
-    <p class="employment-dates"><time datetime="2026-01">January 2026</time> <span aria-hidden="true">—</span> Present <span class="employment-divider" aria-hidden="true">/</span> Contract</p>
-  </div>
-  <div class="work-grid">
-    <div class="work-project-list">
-      <details class="work-card work-project" id="scanning">
-        <summary><span class="project-summary-copy"><span class="work-project-title">Vulnerability investigation</span><span class="work-project-overview">Researching findings and helping engineers decide what to do next.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
-        <div class="work-project-body"><div><h4>My contribution</h4><p>I review potential false positives with engineers, using their evidence, application context, and additional research to assess the risk.</p></div><div><h4>Approach</h4><p>GitLab findings, repository and container analysis, and vulnerability research.</p></div><div><h4>Purpose</h4><p>Clearer decisions about remediation, exceptions, and newly disclosed vulnerabilities.</p></div></div>
-      </details>
-      <details class="work-card work-project" id="exceptions">
-        <summary><span class="project-summary-copy"><span class="work-project-title">Security exceptions</span><span class="work-project-overview">Connecting mitigation plans, approvals, and current findings.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
-        <div class="work-project-body"><div><h4>My contribution</h4><p>I assess exception requests and their mitigation and remediation plans, and built automated follow-up for approved and expired exceptions.</p></div><div><h4>Approach</h4><p>Python and API workflows match recurring findings when unique vulnerability IDs change and retain approval history.</p></div><div><h4>Purpose</h4><p>Keeps the approval and its supporting context connected to the finding.</p></div></div>
-      </details>
-      <details class="work-card work-project" id="migration">
-        <summary><span class="project-summary-copy"><span class="work-project-title">CI/CD security integration</span><span class="work-project-overview">Supporting scanner adoption and shift-left security.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
-        <div class="work-project-body"><div><h4>My contribution</h4><p>I helped integrate scanners during the Snyk-to-GitLab migration and met with engineering teams about security requirements and pipeline blockers.</p></div><div><h4>Approach</h4><p>Integration checks, developer walkthroughs, and investigation of security-policy conflicts.</p></div><div><h4>Purpose</h4><p>Supports earlier security checks while accounting for corporate security requirements.</p></div></div>
-      </details>
-      <details class="work-card work-project" id="reporting">
-        <summary><span class="project-summary-copy"><span class="work-project-title">Security data and automation</span><span class="work-project-overview">Turning security reports into useful data and repeatable workflows.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
-        <div class="work-project-body"><div><h4>My contribution</h4><p>I developed AppSec data lake architecture, Python cloud functions, and MCP lookup tools, with design reviews from a colleague and manager.</p></div><div><h4>Approach</h4><p>API collection, source-data validation, cloud-function optimization, and DevOps collaboration. Bruno collections document repeatable API investigations.</p></div><div><h4>Purpose</h4><p>Supports remediation tracking and leadership requests. I presented the findings and explained how the data was validated and why it mattered.</p></div></div>
-      </details>
-      <details class="work-card work-project" id="dependencies">
-        <summary><span class="project-summary-copy"><span class="work-project-title">Software supply chain analysis</span><span class="work-project-overview">Making dependency inventories more useful for risk reviews.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
-        <div class="work-project-body"><div><h4>My contribution</h4><p>I built CycloneDX SBOM collection and added advisory, package-age, deprecation, and license information.</p></div><div><h4>Approach</h4><p>GitLab APIs, deps.dev, OSV, and SPDX license normalization.</p></div><div><h4>Purpose</h4><p>Helps teams identify dependencies that need attention, including deprecated packages requested by leadership.</p></div></div>
-      </details>
-    </div>
-  </div>
-  <p class="private-note"><span class="private-note-mark" aria-hidden="true"></span>No inside baseball: client code, findings, and internal artifacts stay private.</p>
+<div class="work-showcase">
+<div class="role"><div class="employer"><span class="employer-star" aria-hidden="true"><svg viewBox="0 0 100 100" width="30" height="30" xmlns="http://www.w3.org/2000/svg"><path fill="#e21a2d" d="M50 3 61.2 37.5 97.6 37.5 68.2 58.8 79.4 93.3 50 72 20.6 93.3 31.8 58.8 2.4 37.5 38.8 37.5Z"/></svg></span><div><strong>Macy’s Technology</strong><p>Application Security Consultant · Contract</p></div></div><span>January 2026 — Present</span></div>
+<section class="cards" aria-label="Professional work">
+<article id="scanning"><span class="legacy-anchor" id="exceptions"></span><div class="visual visual-one" aria-hidden="true"><div class="diagram-label">VULNERABILITY TRIAGE</div><div class="evidence-inputs"><span>GitLab finding</span><span>Engineer evidence</span></div><div class="flow-arrow">↓</div><div class="review-box">Research + application context</div><div class="flow-arrow">↓</div><div class="decision-paths"><span>Remediate</span><span>Exception review</span><span>False positive</span></div></div><div class="copy"><p class="eyebrow">INVESTIGATION &amp; JUDGMENT</p><h3>Understanding<br>security findings</h3><p>Researching vulnerabilities with engineers and reviewing the evidence behind remediation and exception decisions.</p><a href="work-investigation.html" aria-label="Read about the work: Understanding security findings">Read about the work <span>↗</span></a></div></article>
+<article id="migration"><div class="visual visual-two" aria-hidden="true"><div class="diagram-label">SNYK → GITLAB / CI/CD</div><div class="merge-request">Merge request</div><div class="flow-arrow">↓</div><div class="scanner-grid"><span>SAST</span><span>SCA</span><span>Secrets</span><span>Containers</span></div><div class="flow-arrow">↓</div><div class="review-box">Review findings + resolve blockers</div></div><div class="copy"><p class="eyebrow">SECURITY IN DEVELOPMENT</p><h3>Bringing security<br>into the workflow</h3><p>Helping integrate CI/CD scanners, supporting a tool migration, and working through pipeline blockers with engineering teams.</p><a href="work-development.html" aria-label="Read about the work: Bringing security into the workflow">Read about the work <span>↗</span></a></div></article>
+<article id="reporting"><span class="legacy-anchor" id="dependencies"></span><span class="legacy-anchor" id="report-tools"></span><div class="visual visual-three" aria-hidden="true"><div class="diagram-label">SECURITY DATA PIPELINE</div><div class="data-step"><span>01</span><strong>GitLab APIs</strong><small>REST / GraphQL</small></div><div class="mini-arrow">↓</div><div class="data-step"><span>02</span><strong>Python cloud functions</strong></div><div class="mini-arrow">↓</div><div class="data-step"><span>03</span><strong>PostgreSQL / Cloud SQL</strong></div><div class="validation-note">Source checks → leadership reporting</div></div><div class="copy"><p class="eyebrow">TOOLS &amp; AUTOMATION</p><h3>Making security<br>data useful</h3><p>Developing data lake architecture, cloud functions, and query tools to answer practical AppSec and leadership questions.</p><a href="work-automation.html" aria-label="Read about the work: Making security data useful">Read about the work <span>↗</span></a></div></article>
+</section>
+<p class="showcase-note">Professional work summaries. Client code, findings, and internal artifacts stay private. Diagrams illustrate general workflows.</p>
+</div>
 </section>
 
 <section id="projects" class="section projects-section wrap" aria-labelledby="projects-title">

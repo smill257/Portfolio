@@ -83,33 +83,24 @@
       },
       {
         "@type": "CreativeWork",
-        "name": "Vulnerability investigation",
+        "name": "Understanding security findings",
         "genre": "Professional work summary",
-        "description": "I review potential false positives with engineers, using their evidence, application context, and additional research to assess the risk. GitLab findings, repository and container analysis, and vulnerability research. Clearer decisions about remediation, exceptions, and newly disclosed vulnerabilities."
+        "url": "https://sammiller.netlify.app/work-investigation.html",
+        "description": "Researching vulnerabilities with engineers and reviewing the evidence behind remediation and exception decisions."
       },
       {
         "@type": "CreativeWork",
-        "name": "Security exceptions",
+        "name": "Bringing security into the workflow",
         "genre": "Professional work summary",
-        "description": "I assess exception requests and their mitigation and remediation plans, and built automated follow-up for approved and expired exceptions. Python and API workflows match recurring findings when unique vulnerability IDs change and retain approval history. Keeps the approval and its supporting context connected to the finding."
+        "url": "https://sammiller.netlify.app/work-development.html",
+        "description": "Helping integrate CI/CD scanners, supporting a tool migration, and working through pipeline blockers with engineering teams."
       },
       {
         "@type": "CreativeWork",
-        "name": "CI/CD security integration",
+        "name": "Making security data useful",
         "genre": "Professional work summary",
-        "description": "I helped integrate scanners during the Snyk-to-GitLab migration and met with engineering teams about security requirements and pipeline blockers. Integration checks, developer walkthroughs, and investigation of security-policy conflicts. Supports earlier security checks while accounting for corporate security requirements."
-      },
-      {
-        "@type": "CreativeWork",
-        "name": "Security data and automation",
-        "genre": "Professional work summary",
-        "description": "I developed AppSec data lake architecture, Python cloud functions, and MCP lookup tools, with design reviews from a colleague and manager. API collection, source-data validation, cloud-function optimization, and DevOps collaboration. Bruno collections document repeatable API investigations. Supports remediation tracking and leadership requests. I presented the findings and explained how the data was validated and why it mattered."
-      },
-      {
-        "@type": "CreativeWork",
-        "name": "Software supply chain analysis",
-        "genre": "Professional work summary",
-        "description": "I built CycloneDX SBOM collection and added advisory, package-age, deprecation, and license information. GitLab APIs, deps.dev, OSV, and SPDX license normalization. Helps teams identify dependencies that need attention, including deprecated packages requested by leadership."
+        "url": "https://sammiller.netlify.app/work-automation.html",
+        "description": "Developing data lake architecture, cloud functions, and query tools to answer practical AppSec and leadership questions."
       }
     ]
   }
