@@ -79,7 +79,7 @@ h1 { margin: 0 0 13px; font-size: clamp(3.7rem, 7vw, 6.5rem); font-weight: 760; 
 .employment-dates { flex: 0 0 auto; color: var(--muted); font-size: .85rem; }
 .employment-dates > span:first-of-type { color: var(--red); padding-inline: 3px; }
 .employment-divider { color: var(--line-strong); padding-inline: 7px; }
-.work-grid { display: grid; grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--line); }
+.work-grid { display: grid; grid-template-columns: 1fr; gap: 0; }
 .work-card { min-width: 0; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.2fr); grid-template-areas: "heading description" "heading reason" "heading detail"; gap: 8px 42px; padding: 27px 24px; border-bottom: 1px solid var(--line); background: var(--panel); }
 .work-heading { grid-area: heading; }
 .work-card-top { margin-bottom: 10px; display: flex; align-items: baseline; gap: 15px; }
@@ -351,4 +351,40 @@ footer a { min-height: 42px; display: flex; align-items: center; }
 }
 @media (prefers-reduced-motion: reduce) {
   .d20-roll.is-rolling .d20 { animation: d20-roll-gentle .36s ease-out 1 !important; }
+}
+/* Professional work: one featured case study and compact project disclosures. */
+.work-card.work-feature { display: grid; grid-template-columns: 1.05fr 1fr; grid-template-areas: none; gap: 48px; padding: 38px; border: 1px solid var(--line); border-top: 2px solid var(--red); }
+.work-feature h3 { max-width: none; font-size: clamp(1.8rem, 3vw, 2.45rem); line-height: 1.16; margin: 17px 0 20px; }
+.feature-description { max-width: 40ch; color: var(--muted); line-height: 1.75; }
+.feature-tags { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 25px 0 0; list-style: none; }
+.feature-tags li { font: .72rem var(--mono); color: var(--muted); border: 1px solid var(--line-strong); padding: 7px 10px; }
+.feature-story { display: grid; gap: 23px; border-left: 1px solid var(--line); padding-left: 32px; }
+.feature-story h4, .work-project-body h4 { color: var(--text); font-size: .86rem; font-weight: 600; margin: 0 0 7px; }
+.feature-story p, .work-project-body p { color: var(--muted); font-size: .94rem; line-height: 1.7; margin: 0; }
+.work-list-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; margin: 35px 0 13px; }
+.work-list-heading > p:last-child { color: var(--muted); font-size: .83rem; }
+.work-project-list { border-top: 1px solid var(--line); }
+.work-card.work-project { display: block; padding: 0; border-bottom: 1px solid var(--line); background: transparent; }
+.work-project > summary { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 22px 4px; list-style: none; cursor: pointer; }
+.work-project > summary::-webkit-details-marker { display: none; }
+.project-summary-copy { display: grid; gap: 7px; }
+.work-project-title { color: var(--text); font-size: 1.12rem; font-weight: 600; letter-spacing: -.015em; }
+.work-project-overview { color: var(--muted); font-size: .91rem; line-height: 1.5; }
+.project-expand { position: relative; width: 28px; height: 28px; flex: 0 0 28px; border: 1px solid var(--line-strong); border-radius: 50%; }
+.project-expand::before, .project-expand::after { content: ''; position: absolute; background: var(--red); left: 8px; top: 12px; width: 10px; height: 1px; }
+.project-expand::after { transform: rotate(90deg); }
+.work-project[open] .project-expand::after { transform: rotate(0); }
+.work-project > summary:hover .work-project-title { color: var(--red); }
+.work-project[open] { background: var(--panel); }
+.work-project[open] > summary { padding-inline: 20px; }
+.work-project-body { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 28px; padding: 0 20px 26px; }
+@media (max-width: 760px) {
+  .work-card.work-feature { grid-template-columns: 1fr; gap: 28px; padding: 25px 22px; }
+  .feature-description { max-width: none; }
+  .feature-story { border-left: 0; border-top: 1px solid var(--line); padding: 23px 0 0; gap: 20px; }
+  .work-list-heading { display: block; margin-top: 28px; }
+  .work-list-heading > p:last-child { margin-top: 7px; }
+  .work-project > summary { padding: 20px 2px; gap: 16px; }
+  .work-project-body { grid-template-columns: 1fr; gap: 19px; }
+  .work-project-title { font-size: 1.04rem; }
 }

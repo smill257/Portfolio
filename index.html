@@ -44,42 +44,48 @@
 </section>
 
 <section id="work" class="section work-section wrap" aria-labelledby="work-title">
-  <header class="section-heading"><p class="eyebrow">01 / THE DAY JOB</p><h2 id="work-title">AppSec in practice</h2><p>Code, data, and the people who need to use them. A few examples from my contract work.</p></header>
+  <header class="section-heading"><p class="eyebrow">01 / THE DAY JOB</p><h2 id="work-title">AppSec in practice</h2><p>Security engineering, investigation, and developer support. Selected work from my contract role.</p></header>
   <div class="employment">
     <div class="employer-lockup"><p class="employer-name">Macy&rsquo;s Technology</p><p class="employer-role">Application Security Consultant</p></div>
     <p class="employment-dates"><time datetime="2026-01">January 2026</time> <span aria-hidden="true">—</span> Present <span class="employment-divider" aria-hidden="true">/</span> Contract</p>
   </div>
   <div class="work-grid">
-    <article class="work-card" id="scanning">
-      <div class="work-heading"><div class="work-card-top"><span class="work-icon" aria-hidden="true">01</span><p class="eyebrow">SAST <span aria-hidden="true">·</span> SCA <span aria-hidden="true">·</span> CI/CD</p></div><h3>Investigate findings and scanner behavior</h3></div><p class="work-description">I investigate false positives, scanner transitions, and security-policy conflicts, and support developers when merge requests are blocked.</p>
-      <p class="work-reason">Helps teams distinguish remediation work from scanner or policy issues.</p>
-      <details class="work-detail"><summary>Technical detail<span class="sr-only">: Investigate findings and scanner behavior</span></summary><p>I compare finding history, pipeline activity, and scanner changes to explain unexpected results. I also support zero-day exposure reviews and incident triage through repository searches, container analysis, and credential-remediation follow-up.</p></details>
+    <article class="work-card work-feature" id="reporting" aria-labelledby="data-lake-title">
+      <div class="feature-intro">
+        <p class="eyebrow">FEATURED WORK / SECURITY ENGINEERING</p>
+        <h3 id="data-lake-title">An AppSec data lake.<br>A clearer view of the work.</h3>
+        <p class="feature-description">I developed the architecture for a shared security data lake and cloud functions that collect reports and metrics for engineering and leadership.</p>
+        <ul class="feature-tags" aria-label="Project technologies"><li>Python</li><li>PostgreSQL</li><li>Google Cloud</li></ul>
+      </div>
+      <div class="feature-story">
+        <div><h4>My contribution</h4><p>Designed the architecture, schemas, and views, with colleague and manager reviews to keep the project aligned with its scope.</p></div>
+        <div><h4>From source to report</h4><p>Built API collection workflows, checked data against its source, and worked with DevOps on deployment and cloud-function optimization.</p></div>
+        <div><h4>Put to use</h4><p>Built analyses for leadership requests and presented the findings, validation methods, and why the data mattered.</p></div>
+      </div>
     </article>
-    <article class="work-card" id="reporting">
-      <div class="work-heading"><div class="work-card-top"><span class="work-icon" aria-hidden="true">02</span><p class="eyebrow">PYTHON <span aria-hidden="true">·</span> GRAPHQL <span aria-hidden="true">·</span> POSTGRESQL</p></div><h3>Build a security data lake</h3></div><p class="work-description">I developed the architecture for an AppSec data lake and Python cloud functions to collect security reports and metrics.</p>
-      <p class="work-reason">Gives engineers and leadership a consistent view of security work and remediation priorities.</p>
-      <details class="work-detail"><summary>Technical detail<span class="sr-only">: Build a security data lake</span></summary><p>I reviewed the design with a colleague and manager, checked collected data against its source, and worked with DevOps on deployment. I also optimized memory use and execution time for cloud functions.</p></details>
-    </article>
-    <article class="work-card" id="dependencies">
-      <div class="work-heading"><div class="work-card-top"><span class="work-icon" aria-hidden="true">03</span><p class="eyebrow">PYTHON <span aria-hidden="true">·</span> CYCLONEDX <span aria-hidden="true">·</span> APIs</p></div><h3>Understand software supply chain risk</h3></div><p class="work-description">I built CycloneDX SBOM collection and dependency-health workflows to review package age, deprecation, advisories, and license information.</p>
-      <p class="work-reason">Adds lifecycle context to dependency inventories and remediation decisions.</p>
-      <details class="work-detail"><summary>Technical detail<span class="sr-only">: Understand software supply chain risk</span></summary><p>Python collects SBOM artifacts through GitLab APIs and organizes snapshots for review. Package enrichment through deps.dev and OSV, alongside SPDX license normalization, helps make dependency evidence more consistent.</p></details>
-    </article>
-    <article class="work-card" id="exceptions">
-      <div class="work-heading"><div class="work-card-top"><span class="work-icon" aria-hidden="true">04</span><p class="eyebrow">PYTHON <span aria-hidden="true">·</span> POSTGRESQL <span aria-hidden="true">·</span> GRAPHQL</p></div><h3>Keep exceptions connected to findings</h3></div><p class="work-description">I review security exception requests and their mitigation and remediation plans, and built workflows to track approved exceptions and expired approvals.</p>
-      <p class="work-reason">Keeps exception follow-up connected to the finding as scanner results change.</p>
-      <details class="work-detail"><summary>Technical detail<span class="sr-only">: Keep exceptions connected to findings</span></summary><p>I normalize finding attributes to match recurring findings when unique vulnerability IDs change. Reconciliation preserves approval history and helps investigate policy conflicts that interrupt merge requests.</p></details>
-    </article>
-    <article class="work-card" id="report-tools">
-      <div class="work-heading"><div class="work-card-top"><span class="work-icon" aria-hidden="true">05</span><p class="eyebrow">PYTHON <span aria-hidden="true">·</span> FASTMCP <span aria-hidden="true">·</span> GOOGLE CLOUD</p></div><h3>Make security reports easier to query</h3></div><p class="work-description">I built Python and MCP tools to query security reports, look up repository context, review exception status, and investigate CVE exposure.</p>
-      <p class="work-reason">Makes recurring AppSec questions easier to answer and helps focus investigation.</p>
-      <details class="work-detail"><summary>Technical detail<span class="sr-only">: Make security reports easier to query</span></summary><p>Focused queries support SLA reviews, repository lookups, and vulnerability searches. I also document REST and GraphQL requests in Bruno collections so teammates can repeat common investigations.</p></details>
-    </article>
-    <article class="work-card" id="migration">
-      <div class="work-heading"><div class="work-card-top"><span class="work-icon" aria-hidden="true">06</span><p class="eyebrow">GITLAB <span aria-hidden="true">·</span> SNYK <span aria-hidden="true">·</span> DEVELOPER SUPPORT</p></div><h3>Make security tools easier to adopt</h3></div><p class="work-description">I supported the Snyk-to-GitLab migration through integration validation, reporting, automation, and walkthroughs for embedded engineers.</p>
-      <p class="work-reason">Helps engineers understand scanner changes and act on relevant findings.</p>
-      <details class="work-detail"><summary>Technical detail<span class="sr-only">: Make security tools easier to adopt</span></summary><p>I support scanner retirement and finding reconciliation, document API workflows, and use CISA KEV, EPSS, and available fixes to add context to vulnerability prioritization.</p></details>
-    </article>
+    <div class="work-list-heading"><p class="eyebrow">MORE OF MY WORK</p><p>Select a project to explore my contribution.</p></div>
+    <div class="work-project-list">
+      <details class="work-card work-project" id="scanning">
+        <summary><span class="project-summary-copy"><span class="work-project-title">Vulnerability investigation</span><span class="work-project-overview">Researching findings and helping engineers decide what to do next.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
+        <div class="work-project-body"><div><h4>My contribution</h4><p>I review potential false positives with engineers, using their evidence, application context, and additional research to assess the risk.</p></div><div><h4>Approach</h4><p>GitLab findings, repository and container analysis, and vulnerability research.</p></div><div><h4>Purpose</h4><p>Clearer decisions about remediation, exceptions, and newly disclosed vulnerabilities.</p></div></div>
+      </details>
+      <details class="work-card work-project" id="exceptions">
+        <summary><span class="project-summary-copy"><span class="work-project-title">Security exception review</span><span class="work-project-overview">Connecting mitigation plans, approvals, and current findings.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
+        <div class="work-project-body"><div><h4>My contribution</h4><p>I assess exception requests and their mitigation and remediation plans, and built automated follow-up for approved and expired exceptions.</p></div><div><h4>Approach</h4><p>Python and API workflows match recurring findings when unique vulnerability IDs change and retain approval history.</p></div><div><h4>Purpose</h4><p>Keeps the approval and its supporting context connected to the finding.</p></div></div>
+      </details>
+      <details class="work-card work-project" id="dependencies">
+        <summary><span class="project-summary-copy"><span class="work-project-title">Software supply chain analysis</span><span class="work-project-overview">Making dependency inventories more useful for risk reviews.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
+        <div class="work-project-body"><div><h4>My contribution</h4><p>I built CycloneDX SBOM collection and added advisory, package-age, deprecation, and license information.</p></div><div><h4>Approach</h4><p>GitLab APIs, deps.dev, OSV, and SPDX license normalization.</p></div><div><h4>Purpose</h4><p>Helps teams identify dependencies that need attention, including deprecated packages requested by leadership.</p></div></div>
+      </details>
+      <details class="work-card work-project" id="migration">
+        <summary><span class="project-summary-copy"><span class="work-project-title">Security in the developer workflow</span><span class="work-project-overview">Supporting scanner adoption and shift-left security.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
+        <div class="work-project-body"><div><h4>My contribution</h4><p>I helped integrate scanners during the Snyk-to-GitLab migration and met with engineering teams about security requirements and pipeline blockers.</p></div><div><h4>Approach</h4><p>Integration checks, developer walkthroughs, and investigation of security-policy conflicts.</p></div><div><h4>Purpose</h4><p>Supports earlier security checks while accounting for corporate security requirements.</p></div></div>
+      </details>
+      <details class="work-card work-project" id="report-tools">
+        <summary><span class="project-summary-copy"><span class="work-project-title">AppSec query tools</span><span class="work-project-overview">Focused answers without repeatedly downloading whole reports.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
+        <div class="work-project-body"><div><h4>My contribution</h4><p>I built Python and MCP tools for repository, vulnerability, and exception lookups and documented API requests for teammates.</p></div><div><h4>Approach</h4><p>Python, FastMCP, REST and GraphQL APIs, and Bruno collections.</p></div><div><h4>Purpose</h4><p>Makes recurring investigations easier to repeat and share across the team.</p></div></div>
+      </details>
+    </div>
   </div>
   <p class="private-note"><span class="private-note-mark" aria-hidden="true"></span>No inside baseball: client code, findings, and internal artifacts stay private.</p>
 </section>
