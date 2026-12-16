@@ -1,4 +1,9 @@
 /* Professional portfolio cards and case study pages. */
+.work-toolkit { padding-top:34px; margin-top:34px; border-top:1px solid var(--line); }
+.work-toolkit .section-heading { margin-bottom:20px; }
+.work-showcase .work-toolkit h3 { font-size:1.35rem; letter-spacing:-.025em; }
+.work-toolkit .tool-button { min-height:94px; }
+.work-toolkit .tool-grid-secondary .tool-button { min-height:82px; }
 .work-showcase .role { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:18px 0 24px; margin-bottom:14px; border-top:1px solid var(--line); }
 .work-showcase .employer { display:flex; align-items:center; gap:16px; }
 .work-showcase .employer-star { display:flex; width:30px; flex:0 0 30px; }
