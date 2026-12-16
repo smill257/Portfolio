@@ -83,39 +83,33 @@
       },
       {
         "@type": "CreativeWork",
-        "name": "Investigate findings and scanner behavior",
+        "name": "Vulnerability investigation",
         "genre": "Professional work summary",
-        "description": "I investigate false positives, scanner transitions, and security-policy conflicts, and support developers when merge requests are blocked. Helps teams distinguish remediation work from scanner or policy issues."
+        "description": "I review potential false positives with engineers, using their evidence, application context, and additional research to assess the risk. GitLab findings, repository and container analysis, and vulnerability research. Clearer decisions about remediation, exceptions, and newly disclosed vulnerabilities."
       },
       {
         "@type": "CreativeWork",
-        "name": "Build a security data lake",
+        "name": "Security exceptions",
         "genre": "Professional work summary",
-        "description": "I developed the architecture for an AppSec data lake and Python cloud functions to collect security reports and metrics. Gives engineers and leadership a consistent view of security work and remediation priorities."
+        "description": "I assess exception requests and their mitigation and remediation plans, and built automated follow-up for approved and expired exceptions. Python and API workflows match recurring findings when unique vulnerability IDs change and retain approval history. Keeps the approval and its supporting context connected to the finding."
       },
       {
         "@type": "CreativeWork",
-        "name": "Understand software supply chain risk",
+        "name": "CI/CD security integration",
         "genre": "Professional work summary",
-        "description": "I built CycloneDX SBOM collection and dependency-health workflows to review package age, deprecation, advisories, and license information. Adds lifecycle context to dependency inventories and remediation decisions."
+        "description": "I helped integrate scanners during the Snyk-to-GitLab migration and met with engineering teams about security requirements and pipeline blockers. Integration checks, developer walkthroughs, and investigation of security-policy conflicts. Supports earlier security checks while accounting for corporate security requirements."
       },
       {
         "@type": "CreativeWork",
-        "name": "Keep exceptions connected to findings",
+        "name": "Security data and automation",
         "genre": "Professional work summary",
-        "description": "I review security exception requests and their mitigation and remediation plans, and built workflows to track approved exceptions and expired approvals. Keeps exception follow-up connected to the finding as scanner results change."
+        "description": "I developed AppSec data lake architecture, Python cloud functions, and MCP lookup tools, with design reviews from a colleague and manager. API collection, source-data validation, cloud-function optimization, and DevOps collaboration. Bruno collections document repeatable API investigations. Supports remediation tracking and leadership requests. I presented the findings and explained how the data was validated and why it mattered."
       },
       {
         "@type": "CreativeWork",
-        "name": "Make security reports easier to query",
+        "name": "Software supply chain analysis",
         "genre": "Professional work summary",
-        "description": "I built Python and MCP tools to query security reports, look up repository context, review exception status, and investigate CVE exposure. Makes recurring AppSec questions easier to answer and helps focus investigation."
-      },
-      {
-        "@type": "CreativeWork",
-        "name": "Make security tools easier to adopt",
-        "genre": "Professional work summary",
-        "description": "I supported the Snyk-to-GitLab migration through integration validation, reporting, automation, and walkthroughs for embedded engineers. Helps engineers understand scanner changes and act on relevant findings."
+        "description": "I built CycloneDX SBOM collection and added advisory, package-age, deprecation, and license information. GitLab APIs, deps.dev, OSV, and SPDX license normalization. Helps teams identify dependencies that need attention, including deprecated packages requested by leadership."
       }
     ]
   }

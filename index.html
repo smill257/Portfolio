@@ -50,40 +50,26 @@
     <p class="employment-dates"><time datetime="2026-01">January 2026</time> <span aria-hidden="true">—</span> Present <span class="employment-divider" aria-hidden="true">/</span> Contract</p>
   </div>
   <div class="work-grid">
-    <article class="work-card work-feature" id="reporting" aria-labelledby="data-lake-title">
-      <div class="feature-intro">
-        <p class="eyebrow">FEATURED WORK / SECURITY ENGINEERING</p>
-        <h3 id="data-lake-title">An AppSec data lake.<br>A clearer view of the work.</h3>
-        <p class="feature-description">I developed the architecture for a shared security data lake and cloud functions that collect reports and metrics for engineering and leadership.</p>
-        <ul class="feature-tags" aria-label="Project technologies"><li>Python</li><li>PostgreSQL</li><li>Google Cloud</li></ul>
-      </div>
-      <div class="feature-story">
-        <div><h4>My contribution</h4><p>Designed the architecture, schemas, and views, with colleague and manager reviews to keep the project aligned with its scope.</p></div>
-        <div><h4>From source to report</h4><p>Built API collection workflows, checked data against its source, and worked with DevOps on deployment and cloud-function optimization.</p></div>
-        <div><h4>Put to use</h4><p>Built analyses for leadership requests and presented the findings, validation methods, and why the data mattered.</p></div>
-      </div>
-    </article>
-    <div class="work-list-heading"><p class="eyebrow">MORE OF MY WORK</p><p>Select a project to explore my contribution.</p></div>
     <div class="work-project-list">
       <details class="work-card work-project" id="scanning">
         <summary><span class="project-summary-copy"><span class="work-project-title">Vulnerability investigation</span><span class="work-project-overview">Researching findings and helping engineers decide what to do next.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
         <div class="work-project-body"><div><h4>My contribution</h4><p>I review potential false positives with engineers, using their evidence, application context, and additional research to assess the risk.</p></div><div><h4>Approach</h4><p>GitLab findings, repository and container analysis, and vulnerability research.</p></div><div><h4>Purpose</h4><p>Clearer decisions about remediation, exceptions, and newly disclosed vulnerabilities.</p></div></div>
       </details>
       <details class="work-card work-project" id="exceptions">
-        <summary><span class="project-summary-copy"><span class="work-project-title">Security exception review</span><span class="work-project-overview">Connecting mitigation plans, approvals, and current findings.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
+        <summary><span class="project-summary-copy"><span class="work-project-title">Security exceptions</span><span class="work-project-overview">Connecting mitigation plans, approvals, and current findings.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
         <div class="work-project-body"><div><h4>My contribution</h4><p>I assess exception requests and their mitigation and remediation plans, and built automated follow-up for approved and expired exceptions.</p></div><div><h4>Approach</h4><p>Python and API workflows match recurring findings when unique vulnerability IDs change and retain approval history.</p></div><div><h4>Purpose</h4><p>Keeps the approval and its supporting context connected to the finding.</p></div></div>
+      </details>
+      <details class="work-card work-project" id="migration">
+        <summary><span class="project-summary-copy"><span class="work-project-title">CI/CD security integration</span><span class="work-project-overview">Supporting scanner adoption and shift-left security.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
+        <div class="work-project-body"><div><h4>My contribution</h4><p>I helped integrate scanners during the Snyk-to-GitLab migration and met with engineering teams about security requirements and pipeline blockers.</p></div><div><h4>Approach</h4><p>Integration checks, developer walkthroughs, and investigation of security-policy conflicts.</p></div><div><h4>Purpose</h4><p>Supports earlier security checks while accounting for corporate security requirements.</p></div></div>
+      </details>
+      <details class="work-card work-project" id="reporting">
+        <summary><span class="project-summary-copy"><span class="work-project-title">Security data and automation</span><span class="work-project-overview">Turning security reports into useful data and repeatable workflows.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
+        <div class="work-project-body"><div><h4>My contribution</h4><p>I developed AppSec data lake architecture, Python cloud functions, and MCP lookup tools, with design reviews from a colleague and manager.</p></div><div><h4>Approach</h4><p>API collection, source-data validation, cloud-function optimization, and DevOps collaboration. Bruno collections document repeatable API investigations.</p></div><div><h4>Purpose</h4><p>Supports remediation tracking and leadership requests. I presented the findings and explained how the data was validated and why it mattered.</p></div></div>
       </details>
       <details class="work-card work-project" id="dependencies">
         <summary><span class="project-summary-copy"><span class="work-project-title">Software supply chain analysis</span><span class="work-project-overview">Making dependency inventories more useful for risk reviews.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
         <div class="work-project-body"><div><h4>My contribution</h4><p>I built CycloneDX SBOM collection and added advisory, package-age, deprecation, and license information.</p></div><div><h4>Approach</h4><p>GitLab APIs, deps.dev, OSV, and SPDX license normalization.</p></div><div><h4>Purpose</h4><p>Helps teams identify dependencies that need attention, including deprecated packages requested by leadership.</p></div></div>
-      </details>
-      <details class="work-card work-project" id="migration">
-        <summary><span class="project-summary-copy"><span class="work-project-title">Security in the developer workflow</span><span class="work-project-overview">Supporting scanner adoption and shift-left security.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
-        <div class="work-project-body"><div><h4>My contribution</h4><p>I helped integrate scanners during the Snyk-to-GitLab migration and met with engineering teams about security requirements and pipeline blockers.</p></div><div><h4>Approach</h4><p>Integration checks, developer walkthroughs, and investigation of security-policy conflicts.</p></div><div><h4>Purpose</h4><p>Supports earlier security checks while accounting for corporate security requirements.</p></div></div>
-      </details>
-      <details class="work-card work-project" id="report-tools">
-        <summary><span class="project-summary-copy"><span class="work-project-title">AppSec query tools</span><span class="work-project-overview">Focused answers without repeatedly downloading whole reports.</span></span><span class="project-expand" aria-hidden="true"></span></summary>
-        <div class="work-project-body"><div><h4>My contribution</h4><p>I built Python and MCP tools for repository, vulnerability, and exception lookups and documented API requests for teammates.</p></div><div><h4>Approach</h4><p>Python, FastMCP, REST and GraphQL APIs, and Bruno collections.</p></div><div><h4>Purpose</h4><p>Makes recurring investigations easier to repeat and share across the team.</p></div></div>
       </details>
     </div>
   </div>
