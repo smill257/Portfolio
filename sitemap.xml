@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sammiller.netlify.app/</loc></url>
-  <url><loc>https://sammiller.netlify.app/work-investigation.html</loc></url>
-  <url><loc>https://sammiller.netlify.app/work-development.html</loc></url>
-  <url><loc>https://sammiller.netlify.app/work-automation.html</loc></url>
+  <url><loc>https://sammiller.netlify.app/work-investigation</loc></url>
+  <url><loc>https://sammiller.netlify.app/work-development</loc></url>
+  <url><loc>https://sammiller.netlify.app/work-automation</loc></url>
 </urlset>
