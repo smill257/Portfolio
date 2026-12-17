@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://sammiller.netlify.app/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Sam Miller",
+    "jobTitle": "Application Security Consultant",
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Atlanta, Georgia"
+    },
+    "description": "Application Security Consultant based in Atlanta. I investigate application security findings, support developers with remediation, and integrate security testing into GitLab CI/CD. My work includes dependency analysis, exception tracking, a security data lake, and Python cloud functions for security reporting. B.B.A. in Information Security & Assurance, Kennesaw State University, Magna Cum Laude.",
+    "sameAs": [
+      "https://github.com/smill257",
+      "https://www.linkedin.com/in/booleanmethods/"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Kennesaw State University"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Bachelor of Business Administration",
+      "name": "B.B.A. in Information Security & Assurance, Magna Cum Laude",
+      "recognizedBy": {
+        "@type": "CollegeOrUniversity",
+        "name": "Kennesaw State University"
+      }
+    },
+    "award": "Magna Cum Laude",
+    "knowsAbout": [
+      "Python",
+      "GraphQL",
+      "REST APIs",
+      "Application security",
+      "SAST",
+      "Dependency scanning",
+      "PostgreSQL",
+      "Security automation",
+      "Vulnerability assessment",
+      "Server hardening",
+      "Security data organization",
+      "Nmap",
+      "Greenbone",
+      "Google Cloud Storage",
+      "CycloneDX SBOMs",
+      "FastMCP",
+      "Security data pipelines",
+      "Software supply chain security",
+      "deps.dev",
+      "OSV",
+      "SPDX",
+      "Cloud Run",
+      "Cloud SQL",
+      "CISA KEV",
+      "EPSS",
+      "Bruno"
+    ],
+    "subjectOf": [
+      {
+        "@type": "CreativeWork",
+        "name": "Smart VIN Decoder",
+        "url": "https://github.com/ksu-is/Smart-VIN-Decoder",
+        "description": "Solo Information Systems semester project: Python command-line client for the NHTSA API, with basic VIN input checks, JSON response parsing, and in-memory lookup history for the session."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "DNS Sinkhole",
+        "description": "Home lab: Pi-hole configured on a Raspberry Pi for DNS filtering and visibility into query and blocking activity."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Server Security Capstone",
+        "url": "https://sammiller.netlify.app/assets/server-security-assessment-public.pdf",
+        "description": "Bachelor's capstone using Nmap and Greenbone to discover exposed services and assess a lab server, with researched findings, hardening recommendations, an executive summary, and scan evidence."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Incident Response Plan Capstone",
+        "url": "https://sammiller.netlify.app/assets/cyber-defense-capstone-public.pdf",
+        "description": "Bachelor's capstone: a semester-long team project led by Sam Miller to develop an incident response plan for a fictional organization, coordinating early response leadership and communications. The plan organizes playbooks, severity levels, communications, and responsibilities, with revisions after a rehearsal and team review."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Understanding security findings",
+        "genre": "Professional work summary",
+        "url": "https://sammiller.netlify.app/work-investigation.html",
+        "description": "Researching vulnerabilities with engineers and reviewing the evidence behind remediation and exception decisions."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Bringing security into the workflow",
+        "genre": "Professional work summary",
+        "url": "https://sammiller.netlify.app/work-development.html",
+        "description": "Helping integrate CI/CD scanners, supporting a tool migration, and working through pipeline blockers with engineering teams."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Making security data useful",
+        "genre": "Professional work summary",
+        "url": "https://sammiller.netlify.app/work-automation.html",
+        "description": "Developing data lake architecture, cloud functions, and query tools to answer practical AppSec and leadership questions."
+      }
+    ]
+  }
+}

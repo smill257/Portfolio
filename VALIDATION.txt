@@ -1,0 +1,7 @@
+Portfolio validation notes
+
+The browser checks exercise local security headers and path restrictions, navigation and in-page links, external-link safety, image loading, the nine toolkit controls, mouse, keyboard, and touch input, reduced motion, and horizontal overflow at desktop, tablet, and narrow-mobile widths. Screenshots are saved as desktop-preview.png and mobile-preview.png.
+
+The accessibility check runs axe-core against WCAG 2.0, 2.1, and 2.2 A/AA criteria at desktop and mobile widths. These automated checks do not certify ADA/WCAG compliance. Browser checks require the local preview server on port 8000 and the Chrome DevTools endpoint on port 9337.
+
+The résumé link opens assets/2026 Sam Miller Resume.pdf. The Cyber Defense project links to a redacted public copy of the Phase 4B plan.

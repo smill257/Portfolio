@@ -1,0 +1,53 @@
+Sam Miller
+
+Marietta, GA | 385-900-9297 | SJ.Miller2k@gmail.com
+sammiller.netlify.app | linkedin.com/in/booleanmethods | github.com/smill257
+
+PROFESSIONAL SUMMARY
+
+Application Security Consultant with hands-on experience in vulnerability triage, finding investigation, CI/CD security testing, and developer remediation support. Developed AppSec data lake architecture and Python cloud functions for vulnerability reporting, GRC exception tracking, and software supply chain analysis.
+
+EXPERIENCE
+
+Macy's Technology | January 2026 - Present
+
+Application Security Consultant (Contract) | Johns Creek, GA
+
+- Designed AppSec data lake architecture, schemas, and views in PostgreSQL on Cloud SQL for remediation tracking and ownership mapping, with colleague and manager design reviews.
+
+- Built API-driven Python cloud functions with pagination and duplicate checks; verified data against GitLab and optimized memory and runtime. Worked with DevOps on Terraform deployments, troubleshooting, and validation.
+
+- Research potential false positives raised by GitLab or engineering teams. Review supporting evidence and application context to determine whether findings represent a security risk and recommend next steps.
+
+- Review exception requests, mitigation measures, and remediation plans. Built automated tracking that keeps approved exceptions linked to findings when unique vulnerability IDs change, retains approval history, and flags expired exceptions.
+
+- Helped integrate GitLab CI/CD scanners during the Snyk migration. Work with engineers on pipeline blocks and shift-left security, supporting requirements for payment-card data, personal information, and key financial assets.
+
+- Built analyses for leadership requests, including deprecated dependencies, and verified data with the team. Presented findings and validation methods, explaining how results addressed leadership priorities.
+
+- Support exposure reviews for newly disclosed vulnerabilities through repository and container analysis. Use CISA KEV, EPSS, and available patches to help teams prioritize remediation.
+
+TECHNICAL SKILLS
+
+Application Security: Vulnerability triage, finding investigation, remediation support, Secure SDLC, Static Application Security Testing (SAST), Software Composition Analysis (SCA), secret detection, container scanning, CycloneDX SBOMs
+
+Programming & Data: Python, Java, SQL, REST APIs, GraphQL, Bash, PowerShell, PostgreSQL, pandas, openpyxl, MCP/FastMCP
+
+Platforms & Tools: GitLab CI/CD, GitLab Ultimate, Snyk, Git, Linux, Google Cloud Run, Cloud SQL, Cloud Storage, Secret Manager, OneTrust, Bruno
+
+PROJECTS
+
+Server Vulnerability Assessment (Academic Capstone)
+Assessed a lab server with Nmap and Greenbone; documented exposed services, scan evidence, risks, and hardening recommendations.
+
+Smart VIN Decoder (Academic Project)
+Built a Python command-line app for NHTSA vehicle lookups, with input checks, REST API calls, JSON parsing, and lookup history for the current session.
+
+EDUCATION
+
+Kennesaw State University | August 2022 - December 2025
+
+B.B.A., Information Security and Assurance, Magna Cum Laude | Kennesaw, GA
+
+GPA: 3.84/4.0 | President's List (5x), Dean's List (1x)
+Study Abroad: USG Goes Global, London, Summer 2024
