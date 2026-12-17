@@ -10,7 +10,7 @@
       "@type": "Place",
       "name": "Atlanta, Georgia"
     },
-    "description": "Application Security Consultant based in Atlanta. I investigate application security findings, support developers with remediation, and integrate security testing into GitLab CI/CD. My work includes dependency analysis, exception tracking, a security data lake, and Python cloud functions for security reporting. B.B.A. in Information Security & Assurance, Kennesaw State University, Magna Cum Laude.",
+    "description": "Application Security Consultant based in Atlanta, open to NYC relocation. Experience in CI/CD security testing, vulnerability investigation, developer remediation, software supply chain analysis, and Python automation. B.B.A. in Information Security & Assurance, Kennesaw State University, Magna Cum Laude.",
     "sameAs": [
       "https://github.com/smill257",
       "https://www.linkedin.com/in/booleanmethods/"
@@ -30,32 +30,34 @@
     },
     "award": "Magna Cum Laude",
     "knowsAbout": [
-      "Python",
-      "GraphQL",
-      "REST APIs",
       "Application security",
+      "Secure SDLC",
+      "DevSecOps",
       "SAST",
-      "Dependency scanning",
-      "PostgreSQL",
-      "Security automation",
-      "Vulnerability assessment",
-      "Server hardening",
-      "Security data organization",
-      "Nmap",
-      "Greenbone",
-      "Google Cloud Storage",
-      "CycloneDX SBOMs",
-      "FastMCP",
-      "Security data pipelines",
+      "Software Composition Analysis",
+      "Secret detection",
+      "Container scanning",
+      "Vulnerability triage",
+      "Remediation support",
       "Software supply chain security",
-      "deps.dev",
-      "OSV",
+      "CycloneDX SBOMs",
       "SPDX",
+      "Python",
+      "REST APIs",
+      "GraphQL",
+      "PostgreSQL",
+      "Google Cloud",
       "Cloud Run",
       "Cloud SQL",
+      "GitLab CI/CD",
+      "Snyk",
+      "MCP/FastMCP",
       "CISA KEV",
       "EPSS",
-      "Bruno"
+      "Bruno",
+      "Nmap",
+      "Greenbone",
+      "Server hardening"
     ],
     "subjectOf": [
       {
@@ -83,24 +85,24 @@
       },
       {
         "@type": "CreativeWork",
-        "name": "Understanding security findings",
-        "genre": "Professional work summary",
-        "url": "https://sammiller.netlify.app/work-investigation.html",
-        "description": "Researching vulnerabilities with engineers and reviewing the evidence behind remediation and exception decisions."
+        "name": "CI/CD Security Integration",
+        "genre": "Professional capability overview",
+        "url": "https://sammiller.netlify.app/work-development",
+        "description": "Integrating application security checks into development workflows and helping developers act on the results."
       },
       {
         "@type": "CreativeWork",
-        "name": "Bringing security into the workflow",
-        "genre": "Professional work summary",
-        "url": "https://sammiller.netlify.app/work-development.html",
-        "description": "Helping integrate CI/CD scanners, supporting a tool migration, and working through pipeline blockers with engineering teams."
+        "name": "Vulnerability Investigation & Remediation",
+        "genre": "Professional capability overview",
+        "url": "https://sammiller.netlify.app/work-investigation",
+        "description": "Assessing security findings in context and translating evidence into clear, practical recommendations."
       },
       {
         "@type": "CreativeWork",
-        "name": "Making security data useful",
-        "genre": "Professional work summary",
-        "url": "https://sammiller.netlify.app/work-automation.html",
-        "description": "Developing data lake architecture, cloud functions, and query tools to answer practical AppSec and leadership questions."
+        "name": "Security Automation & Supply Chain",
+        "genre": "Professional capability overview",
+        "url": "https://sammiller.netlify.app/work-automation",
+        "description": "Using Python, APIs, and dependency context to make repeatable application security analysis more reliable and useful."
       }
     ]
   }

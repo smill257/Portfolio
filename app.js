@@ -2,15 +2,14 @@
 const year=document.getElementById('year');
 if(year) year.textContent=String(new Date().getFullYear());
 const toolNotes=Object.freeze({
- python:{name:'Python',use:'API integrations, data processing, reporting, and automation.',where:'Repository and pipeline inventory, security metrics, and repeatable AppSec workflows.'},
- graphql:{name:'GraphQL',use:'My main API query language.',where:'Gathering repository, pipeline, scanner, and finding data for AppSec reporting.'},
- gitlab:{name:'GitLab',use:'Scanner setup, pipeline data, and security API workflows.',where:'Supporting the Snyk-to-GitLab change, security reporting, and developer-facing processes.'},
- snyk:{name:'Snyk',use:'API access to vulnerability and dependency data.',where:'AppSec reporting and analysis, including support for the Snyk-to-GitLab migration.'},
- postgresql:{name:'PostgreSQL',use:'Organizing exception records, finding history, and security-report data.',where:'Python workflows for exception reconciliation, scheduled follow-up, and security reporting.'},
- elastic:{name:'Elastic Stack',use:'Familiarity with Elastic Stack (ELK).',where:'Part of the broader set of security tools I know.'},
- googlecloud:{name:'Google Cloud',use:'Cloud Run functions, Cloud SQL, and Cloud Storage for AppSec automation.',where:'Scheduled security data pipelines, report-query tooling, and dependency snapshots.'},
- putty:{name:'PuTTY',use:'Familiarity with a remote-access tool.',where:'Part of my broader systems and security toolkit.'},
- bruno:{name:'Bruno',use:'Building and documenting REST and GraphQL API collections.',where:'Repeatable security investigations and API guides for teammates.'}
+ python:{name:'Python',use:'API integration, scripting, and data processing.',where:'API clients, data validation, and repeatable security analysis.'},
+ graphql:{name:'REST & GraphQL',use:'API queries, pagination, and structured responses.',where:'Retrieving and working with information from documented APIs.'},
+ gitlab:{name:'GitLab CI/CD',use:'Security testing in development workflows.',where:'SAST, dependency scanning, secret detection, and container scanning.'},
+ snyk:{name:'Snyk',use:'Application and open-source security analysis.',where:'Reviewing code and dependency findings and understanding remediation options.'},
+ postgresql:{name:'PostgreSQL',use:'Relational modeling, SQL, and data validation.',where:'Organizing structured information for security analysis and reporting.'},
+ googlecloud:{name:'Google Cloud',use:'Cloud functions, managed databases, and object storage.',where:'Running and supporting repeatable automation workloads.'},
+ elastic:{name:'Elastic Stack',use:'Familiarity with search and visualization.',where:'Exploring structured events and logs in security learning environments.'},
+ bruno:{name:'Bruno',use:'Building and documenting API collections.',where:'Testing HTTP requests and making API interactions repeatable.'}
 });
 const buttons=[...document.querySelectorAll('[data-tool]')];
 const toolName=document.getElementById('tool-name');
