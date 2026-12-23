@@ -10,7 +10,7 @@
       "@type": "Place",
       "name": "Atlanta, Georgia"
     },
-    "description": "Application Security Consultant based in Atlanta, open to NYC relocation. Experience in CI/CD security testing, vulnerability investigation, developer remediation, software supply chain analysis, and Python automation. B.B.A. in Information Security & Assurance, Kennesaw State University, Magna Cum Laude.",
+    "description": "Application Security Consultant based in Atlanta, GA and open to New York City and US remote roles. Focused on CI/CD security tooling (GitLab CI/CD, Snyk), vulnerability triage, developer remediation support, exception governance, CycloneDX SBOM analysis, and repeatable security automation workflows. B.B.A. in Information Security & Assurance, Kennesaw State University, Magna Cum Laude.",
     "sameAs": [
       "https://github.com/smill257",
       "https://www.linkedin.com/in/booleanmethods/"
@@ -30,34 +30,33 @@
     },
     "award": "Magna Cum Laude",
     "knowsAbout": [
-      "Application security",
-      "Secure SDLC",
-      "DevSecOps",
-      "SAST",
-      "Software Composition Analysis",
-      "Secret detection",
-      "Container scanning",
-      "Vulnerability triage",
-      "Remediation support",
-      "Software supply chain security",
-      "CycloneDX SBOMs",
-      "SPDX",
       "Python",
-      "REST APIs",
       "GraphQL",
+      "REST APIs",
+      "Application security",
+      "SAST",
+      "Dependency scanning",
       "PostgreSQL",
-      "Google Cloud",
+      "Security automation",
+      "Vulnerability assessment",
+      "Server hardening",
+      "Security data organization",
+      "Nmap",
+      "Greenbone",
+      "Google Cloud Storage",
+      "CycloneDX SBOMs",
+      "FastMCP",
+      "Security data pipelines",
+      "Software supply chain security",
+      "deps.dev",
+      "OSV",
+      "SPDX",
       "Cloud Run",
       "Cloud SQL",
-      "GitLab CI/CD",
-      "Snyk",
-      "MCP/FastMCP",
       "CISA KEV",
       "EPSS",
       "Bruno",
-      "Nmap",
-      "Greenbone",
-      "Server hardening"
+      "Elastic Stack"
     ],
     "subjectOf": [
       {
@@ -85,24 +84,24 @@
       },
       {
         "@type": "CreativeWork",
-        "name": "CI/CD Security Integration",
-        "genre": "Professional capability overview",
-        "url": "https://sammiller.netlify.app/work-development",
-        "description": "Integrating application security checks into development workflows and helping developers act on the results."
-      },
-      {
-        "@type": "CreativeWork",
         "name": "Vulnerability Investigation & Remediation",
         "genre": "Professional capability overview",
         "url": "https://sammiller.netlify.app/work-investigation",
-        "description": "Assessing security findings in context and translating evidence into clear, practical recommendations."
+        "description": "Researching vulnerabilities with engineers and reviewing the evidence behind remediation, exception tracking, and CISA KEV/EPSS prioritization decisions."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "CI/CD Security Integration",
+        "genre": "Professional capability overview",
+        "url": "https://sammiller.netlify.app/work-development",
+        "description": "Integrating SAST, SCA, secret, and container scanners into GitLab CI/CD, supporting the Snyk migration, and troubleshooting pipeline blockers with engineering teams."
       },
       {
         "@type": "CreativeWork",
         "name": "Security Automation & Supply Chain",
         "genre": "Professional capability overview",
         "url": "https://sammiller.netlify.app/work-automation",
-        "description": "Using Python, APIs, and dependency context to make repeatable application security analysis more reliable and useful."
+        "description": "Automating security reporting workflows, CycloneDX SBOM enrichment, and repeatable REST/GraphQL API guides to answer practical AppSec and leadership questions."
       }
     ]
   }

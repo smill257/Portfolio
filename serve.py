@@ -39,6 +39,10 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(404)
                 return
             target = (ROOT / relative).resolve()
+            if not target.is_file() and not target.suffix:
+                html_candidate = (ROOT / f"{relative}.html").resolve()
+                if html_candidate.is_relative_to(ROOT.resolve()) and html_candidate.is_file():
+                    target = html_candidate
             if not target.is_relative_to(ROOT.resolve()) or not target.is_file():
                 self.send_error(404)
                 return

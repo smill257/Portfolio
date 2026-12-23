@@ -2,14 +2,16 @@
 const year=document.getElementById('year');
 if(year) year.textContent=String(new Date().getFullYear());
 const toolNotes=Object.freeze({
- python:{name:'Python',use:'API integration, scripting, and data processing.',where:'API clients, data validation, and repeatable security analysis.'},
- graphql:{name:'REST & GraphQL',use:'API queries, pagination, and structured responses.',where:'Retrieving and working with information from documented APIs.'},
- gitlab:{name:'GitLab CI/CD',use:'Security testing in development workflows.',where:'SAST, dependency scanning, secret detection, and container scanning.'},
- snyk:{name:'Snyk',use:'Application and open-source security analysis.',where:'Reviewing code and dependency findings and understanding remediation options.'},
- postgresql:{name:'PostgreSQL',use:'Relational modeling, SQL, and data validation.',where:'Organizing structured information for security analysis and reporting.'},
- googlecloud:{name:'Google Cloud',use:'Cloud functions, managed databases, and object storage.',where:'Running and supporting repeatable automation workloads.'},
- elastic:{name:'Elastic Stack',use:'Familiarity with search and visualization.',where:'Exploring structured events and logs in security learning environments.'},
- bruno:{name:'Bruno',use:'Building and documenting API collections.',where:'Testing HTTP requests and making API interactions repeatable.'}
+ gitlab:{name:'GitLab CI/CD',use:'Scanner configuration, pipeline troubleshooting, and security API workflows.',where:'Supporting the Snyk-to-GitLab migration, scan coverage checks, MR policy blocks, and developer guidance.'},
+ snyk:{name:'Snyk',use:'SAST/SCA vulnerability data and migration comparison.',where:'Validating findings, reconciling scan coverage, and supporting the transition to GitLab security tooling.'},
+ graphql:{name:'REST & GraphQL',use:'Querying repository, pipeline, scanner, and finding APIs.',where:'Pulling structured security data for reporting, validation against GitLab UI, and exception reconciliation.'},
+ cyclonedx:{name:'CycloneDX',use:'Software Bill of Materials (SBOM) collection and dependency analysis.',where:'Enriching component inventories with public advisories, package age, deprecation status, and license context.'},
+ bruno:{name:'Bruno',use:'Building and documenting repeatable REST and GraphQL API collections.',where:'Standardizing security investigations and sharing API lookup guides across the team.'},
+ postgresql:{name:'PostgreSQL',use:'Organizing exception records, finding history, and security-report views.',where:'Keeping approved exceptions linked across changing finding IDs and supporting scheduled follow-up.'},
+ googlecloud:{name:'Google Cloud',use:'Cloud Run functions, Cloud SQL, and Cloud Storage for AppSec workflows.',where:'Scheduled security data collection, report-query tooling, and dependency snapshots deployed with DevOps.'},
+ python:{name:'Python',use:'Workflow automation, API data collection, and reporting scripts.',where:'Automating repository/pipeline inventory, duplicate checks, exception reconciliation, and repeatable AppSec reporting.'},
+ kevepss:{name:'CISA KEV & EPSS',use:'Exploitation likelihood and known-exploited vulnerability context.',where:'Supporting exposure reviews and helping engineering teams prioritize newly disclosed vulnerabilities and patches.'},
+ elastic:{name:'Elastic Stack',use:'Log exploration, search queries, and security telemetry familiarity (ELK).',where:'Familiarity with Elasticsearch, Logstash, and Kibana as part of my broader security toolkit.'}
 });
 const buttons=[...document.querySelectorAll('[data-tool]')];
 const toolName=document.getElementById('tool-name');

@@ -10,7 +10,8 @@ const toolNotes=Object.freeze({
  postgresql:{name:'PostgreSQL',use:'Organizing exception records, finding history, and security-report views.',where:'Keeping approved exceptions linked across changing finding IDs and supporting scheduled follow-up.'},
  googlecloud:{name:'Google Cloud',use:'Cloud Run functions, Cloud SQL, and Cloud Storage for AppSec workflows.',where:'Scheduled security data collection, report-query tooling, and dependency snapshots deployed with DevOps.'},
  python:{name:'Python',use:'Workflow automation, API data collection, and reporting scripts.',where:'Automating repository/pipeline inventory, duplicate checks, exception reconciliation, and repeatable AppSec reporting.'},
- kevepss:{name:'CISA KEV & EPSS',use:'Exploitation likelihood and known-exploited vulnerability context.',where:'Supporting exposure reviews and helping engineering teams prioritize newly disclosed vulnerabilities and patches.'}
+ kevepss:{name:'CISA KEV & EPSS',use:'Exploitation likelihood and known-exploited vulnerability context.',where:'Supporting exposure reviews and helping engineering teams prioritize newly disclosed vulnerabilities and patches.'},
+ elastic:{name:'Elastic Stack',use:'Log exploration, search queries, and security telemetry familiarity (ELK).',where:'Familiarity with Elasticsearch, Logstash, and Kibana as part of my broader security toolkit.'}
 });
 const buttons=[...document.querySelectorAll('[data-tool]')];
 const toolName=document.getElementById('tool-name');
