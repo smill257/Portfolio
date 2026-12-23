@@ -6,13 +6,13 @@ A static personal portfolio built with semantic HTML, CSS, and lightweight JavaS
 - [LinkedIn](https://www.linkedin.com/in/booleanmethods/)
 - [Résumé (PDF)](https://sammiller.netlify.app/assets/Sam-Miller-Resume-2026.pdf)
 
-The homepage presents general application security capabilities, independently completed academic and home-lab projects, an interactive 10-tool technical toolkit, education, and contact information. The three capability pages cover CI/CD security integration (`/work-development`), vulnerability investigation and remediation (`/work-investigation`), and security automation and software supply chain analysis (`/work-automation`).
+The homepage presents general application security capabilities, independently completed academic and home-lab projects, an interactive 10-tool technical toolkit, education, and contact information. The three capability pages cover [CI/CD security integration](https://sammiller.netlify.app/work-development), [vulnerability investigation and remediation](https://sammiller.netlify.app/work-investigation), and [security automation and software supply chain analysis](https://sammiller.netlify.app/work-automation).
 
 ## Privacy and content scope
 
-Employment is identified only through ordinary professional-history information. The capability pages describe general methods and technologies. They do not describe confidential employer information, actual employer events, client code, internal artifacts, internal systems, or operational metrics. Illustrations are conceptual examples, not representations of employer workflows. This portfolio is a personal website and does not represent any employer.
+Employment is identified only through ordinary professional-history information. The capability pages describe general methods and technologies and omit confidential employer information, client code, internal artifacts, internal systems, and operational metrics. Illustrations are conceptual examples, not representations of employer workflows. This portfolio is a personal website and does not represent any employer.
 
-Personal and academic projects are clearly distinguished from professional experience. The server security assessment is a classroom lab; the public copy removes identifying lab screenshot details. The incident response plan is fictional academic coursework, not a real organization or event. Public capstone copies are redacted. Review any newly published project for privacy and disclosure permissions.
+Personal and academic projects are clearly distinguished from professional experience. The server security assessment is a classroom lab with identifying lab screenshot details removed in the public copy, and the incident response plan is redacted academic coursework for a fictional scenario.
 
 ## Repository layout
 
@@ -26,11 +26,9 @@ Netlify publishes from `dist/` (configured in `netlify.toml`), and the root site
 - `dist/assets/og-card.png`: OpenGraph / social preview card
 - `dist/assets/`: public academic project artifacts, images, and icons
 - `dist/_headers`, `dist/_redirects`, `dist/robots.txt`, `dist/sitemap.xml`: hosting, CSP security headers, and redirect configuration
-- `update_materials.py`: rebuilds the one-page résumé PDF (`output/pdf/Sam-Miller-Resume-2026.pdf`), plain-text copy, and preview image, then copies the PDF into `dist/assets/`
-- `verify_materials.py`: validates local links, anchors, `profile.json`, OpenGraph image, and one-page extractable résumé PDF, and rebuilds deployment ZIPs
+- `update_materials.py`: rebuilds the one-page résumé PDF (`output/pdf/Sam-Miller-Resume-2026.pdf`), plain-text copy, and preview image, then syncs the PDF into `dist/assets/`
+- `verify_materials.py`: validates local links, anchors, `profile.json`, OpenGraph image, and one-page extractable résumé PDF
 - `serve.py`: local static preview server for `dist/` with CSP headers and clean extensionless URL resolution
-
-The prior portfolio and older résumé are no longer included in the current site tree. They remain recoverable in prior Git commits. Existing Git history and previously deployed copies are not erased by this change.
 
 ## Local preview & verification
 
@@ -48,7 +46,3 @@ python verify_materials.py
 ```
 
 Netlify applies the hosting headers and redirects from `dist/` on deployment. The interactive capability diagrams, toolkit selector, and D20 roll use lightweight local JavaScript with no external APIs or frameworks.
-
-## Accuracy
-
-The résumé and website identify the scope of professional experience without claiming ownership of employer systems or promising specific outcomes. The Smart VIN Decoder is a solo semester project with basic input checks, NHTSA API requests, JSON parsing, and session-only lookup history. The academic incident response project identifies the fictional scenario and team-lead contribution.

@@ -106,7 +106,8 @@ with zipfile.ZipFile(root / "sam-miller-portfolio-source.zip", "w", zipfile.ZIP_
     for item in site.rglob("*"):
         if item.is_file() and item.name not in {"layout-preview.html", "layout-preview.css", "macys-logo.svg"}:
             archive.write(item, item.relative_to(site))
-    for name in ["README.md", "netlify.toml", "serve.py", "update_materials.py", "verify_materials.py", "RESUME-REVIEW.md"]:
-        archive.write(root / name, name)
+    for name in ["README.md", "netlify.toml", "serve.py", "update_materials.py", "verify_materials.py"]:
+        if (root / name).is_file():
+            archive.write(root / name, name)
 
 print("PASS: local assets and anchors; profile JSON; OG image; one-page extractable PDF; matching download; deployment and source ZIPs rebuilt.")

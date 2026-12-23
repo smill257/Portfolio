@@ -1,0 +1,29 @@
+# Private & local originals
+private-originals/
+archive/
+
+# Local browser automation & audit artifacts
+browser-profile/
+accessibility-audit.json
+accessibility-mobile.json
+axe.min.js
+check-accessibility.mjs
+check-browser.mjs
+VALIDATION.txt
+
+# Internal draft notes & one-off build scripts
+RESUME-REVIEW.md
+implement_cards.py
+refresh_work_layout.py
+
+# Generated outputs, archives & preview screenshots
+output/
+*.zip
+*-review.png
+*-preview.png
+
+# Python & OS files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
