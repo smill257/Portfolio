@@ -19,18 +19,18 @@ if not backup.exists() and legacy_site_pdf.exists():
     shutil.copy2(legacy_site_pdf, backup)
 
 BULLETS = [
-    "Design and maintain AppSec data lake architecture, schemas, and views in PostgreSQL on Cloud SQL for remediation tracking and ownership mapping, validated through peer and leadership design reviews.",
-    "Develop API-driven Python Cloud Functions with pagination and duplicate checks, verifying collected data against GitLab while optimizing memory and runtime; partner with DevOps on cloud deployments, troubleshooting, and validation.",
-    "Investigate potential false positives raised by GitLab or engineering teams, evaluating supporting evidence and application context to assess security risk and recommend next steps.",
-    "Review exception requests, mitigation measures, and remediation plans; maintain automated tracking that keeps approved exceptions linked across changing vulnerability IDs, preserves approval history, and flags expired exceptions.",
     "Support GitLab CI/CD scanner integration and Snyk migration, partnering with engineers to resolve pipeline blocks and advance shift-left security for payment-card data, personal information, and key financial assets.",
-    "Produce and present executive vulnerability and deprecated-dependency analyses for leadership, validating datasets with the team and explaining methodology and alignment with corporate priorities.",
+    "Investigate potential false positives raised by GitLab or engineering teams, evaluating supporting evidence and application context to assess security risk and recommend next steps.",
     "Conduct exposure reviews for newly disclosed vulnerabilities across repositories and containers, applying CISA KEV, EPSS, and patch availability to help engineering teams prioritize remediation.",
+    "Review exception requests, mitigation measures, and remediation plans; maintain automated tracking that keeps approved exceptions linked across changing vulnerability IDs, preserves approval history, and flags expired exceptions.",
+    "Produce and present executive vulnerability and deprecated-dependency analyses for leadership, validating datasets with the team and explaining methodology and alignment with corporate priorities.",
+    "Design and maintain AppSec data lake architecture, schemas, and views in PostgreSQL on Cloud SQL for remediation tracking and ownership mapping, validated through peer and leadership design reviews.",
+    "Develop API-driven Python Cloud Functions automating data collection, pagination, and deduplication against GitLab to support reliable reporting and DevOps cloud deployments.",
 ]
 
 SKILLS = [
     ("Application Security", "Vulnerability triage, finding investigation, remediation support, Secure SDLC, Static Application Security Testing (SAST), Software Composition Analysis (SCA), secret detection, container scanning, CycloneDX SBOMs"),
-    ("Programming &amp; Data", "Python, Java, SQL, REST APIs, GraphQL, Bash, PowerShell, PostgreSQL, pandas, openpyxl, MCP/FastMCP"),
+    ("APIs, Scripting &amp; Data", "SQL (PostgreSQL), REST &amp; GraphQL APIs, Python (workflow automation), Bash, PowerShell, pandas, MCP/FastMCP"),
     ("Platforms &amp; Tools", "GitLab CI/CD, GitLab Ultimate, Snyk, Git, Linux, Google Cloud Run, Cloud SQL, Cloud Storage, Secret Manager, OneTrust, Bruno"),
 ]
 
