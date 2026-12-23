@@ -10,7 +10,7 @@
       "@type": "Place",
       "name": "Atlanta, Georgia"
     },
-    "description": "Application Security Consultant based in Atlanta. I investigate application security findings, support developers with remediation, and integrate security testing into GitLab CI/CD. My work includes dependency analysis, exception tracking, a security data lake, and Python cloud functions for security reporting. B.B.A. in Information Security & Assurance, Kennesaw State University, Magna Cum Laude.",
+    "description": "Application Security Consultant based in Atlanta, GA and open to New York City and US remote roles. Focused on CI/CD security tooling (GitLab CI/CD, Snyk), vulnerability triage, developer remediation support, exception governance, CycloneDX SBOM analysis, and repeatable security automation workflows. B.B.A. in Information Security & Assurance, Kennesaw State University, Magna Cum Laude.",
     "sameAs": [
       "https://github.com/smill257",
       "https://www.linkedin.com/in/booleanmethods/"
@@ -83,24 +83,24 @@
       },
       {
         "@type": "CreativeWork",
-        "name": "Understanding security findings",
-        "genre": "Professional work summary",
-        "url": "https://sammiller.netlify.app/work-investigation.html",
-        "description": "Researching vulnerabilities with engineers and reviewing the evidence behind remediation and exception decisions."
+        "name": "Vulnerability Investigation & Remediation",
+        "genre": "Professional capability overview",
+        "url": "https://sammiller.netlify.app/work-investigation",
+        "description": "Researching vulnerabilities with engineers and reviewing the evidence behind remediation, exception tracking, and CISA KEV/EPSS prioritization decisions."
       },
       {
         "@type": "CreativeWork",
-        "name": "Bringing security into the workflow",
-        "genre": "Professional work summary",
-        "url": "https://sammiller.netlify.app/work-development.html",
-        "description": "Helping integrate CI/CD scanners, supporting a tool migration, and working through pipeline blockers with engineering teams."
+        "name": "CI/CD Security Integration",
+        "genre": "Professional capability overview",
+        "url": "https://sammiller.netlify.app/work-development",
+        "description": "Integrating SAST, SCA, secret, and container scanners into GitLab CI/CD, supporting the Snyk migration, and troubleshooting pipeline blockers with engineering teams."
       },
       {
         "@type": "CreativeWork",
-        "name": "Making security data useful",
-        "genre": "Professional work summary",
-        "url": "https://sammiller.netlify.app/work-automation.html",
-        "description": "Developing data lake architecture, cloud functions, and query tools to answer practical AppSec and leadership questions."
+        "name": "Security Automation & Supply Chain",
+        "genre": "Professional capability overview",
+        "url": "https://sammiller.netlify.app/work-automation",
+        "description": "Automating security reporting workflows, CycloneDX SBOM enrichment, and repeatable REST/GraphQL API guides to answer practical AppSec and leadership questions."
       }
     ]
   }

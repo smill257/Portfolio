@@ -2,15 +2,15 @@
 const year=document.getElementById('year');
 if(year) year.textContent=String(new Date().getFullYear());
 const toolNotes=Object.freeze({
- python:{name:'Python',use:'API integrations, data processing, reporting, and automation.',where:'Repository and pipeline inventory, security metrics, and repeatable AppSec workflows.'},
- graphql:{name:'GraphQL',use:'My main API query language.',where:'Gathering repository, pipeline, scanner, and finding data for AppSec reporting.'},
- gitlab:{name:'GitLab',use:'Scanner setup, pipeline data, and security API workflows.',where:'Supporting the Snyk-to-GitLab change, security reporting, and developer-facing processes.'},
- snyk:{name:'Snyk',use:'API access to vulnerability and dependency data.',where:'AppSec reporting and analysis, including support for the Snyk-to-GitLab migration.'},
- postgresql:{name:'PostgreSQL',use:'Organizing exception records, finding history, and security-report data.',where:'Python workflows for exception reconciliation, scheduled follow-up, and security reporting.'},
- elastic:{name:'Elastic Stack',use:'Familiarity with Elastic Stack (ELK).',where:'Part of the broader set of security tools I know.'},
- googlecloud:{name:'Google Cloud',use:'Cloud Run functions, Cloud SQL, and Cloud Storage for AppSec automation.',where:'Scheduled security data pipelines, report-query tooling, and dependency snapshots.'},
- putty:{name:'PuTTY',use:'Familiarity with a remote-access tool.',where:'Part of my broader systems and security toolkit.'},
- bruno:{name:'Bruno',use:'Building and documenting REST and GraphQL API collections.',where:'Repeatable security investigations and API guides for teammates.'}
+ gitlab:{name:'GitLab CI/CD',use:'Scanner configuration, pipeline troubleshooting, and security API workflows.',where:'Supporting the Snyk-to-GitLab migration, scan coverage checks, MR policy blocks, and developer guidance.'},
+ snyk:{name:'Snyk',use:'SAST/SCA vulnerability data and migration comparison.',where:'Validating findings, reconciling scan coverage, and supporting the transition to GitLab security tooling.'},
+ graphql:{name:'REST & GraphQL',use:'Querying repository, pipeline, scanner, and finding APIs.',where:'Pulling structured security data for reporting, validation against GitLab UI, and exception reconciliation.'},
+ cyclonedx:{name:'CycloneDX',use:'Software Bill of Materials (SBOM) collection and dependency analysis.',where:'Enriching component inventories with public advisories, package age, deprecation status, and license context.'},
+ bruno:{name:'Bruno',use:'Building and documenting repeatable REST and GraphQL API collections.',where:'Standardizing security investigations and sharing API lookup guides across the team.'},
+ postgresql:{name:'PostgreSQL',use:'Organizing exception records, finding history, and security-report views.',where:'Keeping approved exceptions linked across changing finding IDs and supporting scheduled follow-up.'},
+ googlecloud:{name:'Google Cloud',use:'Cloud Run functions, Cloud SQL, and Cloud Storage for AppSec workflows.',where:'Scheduled security data collection, report-query tooling, and dependency snapshots deployed with DevOps.'},
+ python:{name:'Python',use:'Workflow automation, API data collection, and reporting scripts.',where:'Automating repository/pipeline inventory, duplicate checks, exception reconciliation, and repeatable AppSec reporting.'},
+ kevepss:{name:'CISA KEV & EPSS',use:'Exploitation likelihood and known-exploited vulnerability context.',where:'Supporting exposure reviews and helping engineering teams prioritize newly disclosed vulnerabilities and patches.'}
 });
 const buttons=[...document.querySelectorAll('[data-tool]')];
 const toolName=document.getElementById('tool-name');

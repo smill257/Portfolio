@@ -62,11 +62,15 @@
 @media(max-width:760px) { .work-showcase .copy h3 { min-height:0; } }
 
 /* Identical text-panel geometry for all three professional work cards. */
-.work-showcase .cards .copy { display:grid; grid-template-rows:1.5em 4em minmax(8em,1fr) 48px; align-items:center; gap:16px; padding:24px; text-align:center; }
+.work-showcase .cards .copy { display:grid; grid-template-rows:1.5em 4em minmax(5.5em,1fr) auto 48px; align-items:center; gap:14px; padding:24px; text-align:center; }
 .work-showcase .cards .copy .eyebrow { line-height:1.5; margin:0; }
 .work-showcase .cards .copy h3 { min-height:0; margin:0; line-height:1.25; }
-.work-showcase .cards .copy > p:not(.eyebrow) { align-self:start; width:100%; max-width:32ch; line-height:1.55; margin:0 auto; }
+.work-showcase .cards .copy > p:not(.eyebrow) { align-self:start; width:100%; max-width:34ch; line-height:1.55; margin:0 auto; }
+.work-showcase .card-proof { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; list-style:none; padding:0; margin:2px 0 4px; }
+.work-showcase .card-proof li { padding:3px 8px; border:1px solid #484045; background:#18171a; color:#ded7d1; font:.66rem/1.4 var(--mono); letter-spacing:.02em; }
 .work-showcase .cards .copy > a { align-self:stretch; width:100%; min-height:48px; margin:0; }
+.case-footer-links { display:flex; flex-wrap:wrap; align-items:center; gap:4px 18px; }
+.case-footer-links a:hover { color:var(--red); }
 @media(min-width:761px) {
  .work-showcase .cards { align-items:stretch; }
  .work-showcase .cards > article { display:flex; flex-direction:column; }
@@ -74,5 +78,5 @@
  .work-showcase .cards > article > .copy { flex:1; }
 }
 @media(max-width:760px) {
- .work-showcase .cards .copy { grid-template-rows:auto auto auto 48px; gap:18px; }
+ .work-showcase .cards .copy { grid-template-rows:auto auto auto auto 48px; gap:16px; }
 }

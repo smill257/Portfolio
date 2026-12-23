@@ -400,4 +400,11 @@ footer a { min-height: 42px; display: flex; align-items: center; }
 .study-map-caption { margin-top:3px; color:var(--muted); font:.6rem/1.5 var(--mono); letter-spacing:.04em; }
 @media(min-width:621px) { .degree-record { padding-top:calc(8px + .62rem * 1.5 + 6px); } }
 @media(max-width:620px) { .study-abroad { grid-template-columns:minmax(0,1fr) 80px; gap:14px; } .study-art img { width:80px; } }
+.inline-link { color: var(--text); text-decoration: underline; text-decoration-color: #87544e; text-underline-offset: 4px; transition: color .16s ease; }
+.inline-link:hover { color: var(--red); }
+.not-found { padding-block: 84px 96px; max-width: 640px; }
+.not-found .eyebrow { margin-bottom: 14px; }
+.not-found h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); letter-spacing: -.06em; margin-bottom: 16px; }
+.not-found p { color: var(--muted); font-size: 1.02rem; line-height: 1.65; }
+.not-found .hero-actions { margin-top: 28px; }
 @media(max-width:380px) { .study-abroad { grid-template-columns:minmax(0,1fr) 65px; padding-left:18px; gap:10px; } .study-art img { width:65px; } .study-map-caption { font-size:.52rem; } }
